@@ -25,7 +25,6 @@ class Event_Organiser_Apple_Cal_Feed {
 	 * The name of our feed.
 	 *
 	 * @since 0.1
-	 * @access public
 	 * @var string
 	 */
 	public $feed_name = 'eo-apple';

@@ -65,7 +65,6 @@ class Event_Organiser_Apple_Cal {
 	 * Instance.
 	 *
 	 * @since 0.1
-	 * @access private
 	 * @var Event_Organiser_Apple_Cal $instance The plugin instance.
 	 */
 	private static $instance;
@@ -74,7 +73,6 @@ class Event_Organiser_Apple_Cal {
 	 * The Apple iCal Feed class.
 	 *
 	 * @since 0.1
-	 * @access public
 	 * @var Event_Organiser_Apple_Cal_Feed
 	 */
 	public $ical;
@@ -83,7 +81,6 @@ class Event_Organiser_Apple_Cal {
 	 * The Shortcode class.
 	 *
 	 * @since 0.1
-	 * @access public
 	 * @var Event_Organiser_Apple_Cal_Shortcode
 	 */
 	public $shortcode;

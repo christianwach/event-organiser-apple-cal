@@ -25,7 +25,6 @@ class Event_Organiser_Apple_Cal_Shortcode {
 	 * The name of the shortcode.
 	 *
 	 * @since 0.1
-	 * @access public
 	 * @var string
 	 */
 	public $shortcode_name = 'eo_apple_subscribe';
