@@ -1,12 +1,12 @@
 === Event Organiser ICS Feed for Apple Calendar ===
 Contributors: needle
 Donate link: https://www.paypal.me/interactivist
-Tags: civicrm, event organiser, events, sync, apple calendar
+Tags: event organiser, events, apple calendar
 Requires at least: 4.9
-Tested up to: 6.8
+Tested up to: 7.2
 Stable tag: 1.0.0a
 License: GPLv2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Provides an ICS feed for the Event Organiser plugin that can be read by Apple Calendar.
 
@@ -22,7 +22,7 @@ This plugin solves a [known issue with Event Organiser iCal feeds](https://githu
 
 This plugin requires:
 
-* [Event Organiser](http://wordpress.org/plugins/event-organiser/) version 3.0 or greater
+* [Event Organiser](https://wordpress.org/plugins/event-organiser/) version 3.0 or greater
 
 ### Shortcode
 

@@ -1,6 +1,15 @@
 Event Organiser ICS Feed for Apple Calendar
 ===========================================
 
+**Contributors:** [needle](https://profiles.wordpress.org/needle/)<br/>
+**Donate link:** https://www.paypal.me/interactivist<br/>
+**Tags:**  event organiser, events, apple calendar<br/>
+**Requires at least:** 4.9<br/>
+**Tested up to:** 7.2<br/>
+**Stable tag:** 1.1.5a<br/>
+**License:** GPLv2 or later<br/>
+**License URI:** https://www.gnu.org/licenses/gpl-2.0.html
+
 A *WordPress* plugin which provides an ICS feed for the *Event Organiser* plugin that can be read by *Apple Calendar*.
 
 
@@ -13,7 +22,7 @@ This solves a [known issue with Event Organiser iCal feeds](https://github.com/s
 
 This plugin requires:
 
-* [Event Organiser](http://wordpress.org/plugins/event-organiser/) version 3.0 or greater
+* [Event Organiser](https://wordpress.org/plugins/event-organiser/) version 3.0 or greater
 
 #### Shortcode ####
 
