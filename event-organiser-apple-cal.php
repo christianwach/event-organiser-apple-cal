@@ -6,7 +6,7 @@
  * Description:       Provides a Feed for Event Organiser Events that is compatible with Apple Calendar.
  * Plugin URI:        https://github.com/christianwach/event-organiser-apple-cal
  * GitHub Plugin URI: https://github.com/christianwach/event-organiser-apple-cal
- * Version:           1.0.0
+ * Version:           1.0.1a
  * Author:            Christian Wach
  * Author URI:        https://haystack.co.uk
  * License:           GPLv2 or later
@@ -35,7 +35,7 @@
 defined( 'ABSPATH' ) || exit;
 
 // Set our version here.
-define( 'EVENT_ORGANISER_APPLE_CAL_VERSION', '1.0.0' );
+define( 'EVENT_ORGANISER_APPLE_CAL_VERSION', '1.0.1a' );
 
 // Store reference to this file.
 if ( ! defined( 'EVENT_ORGANISER_APPLE_CAL_FILE' ) ) {
